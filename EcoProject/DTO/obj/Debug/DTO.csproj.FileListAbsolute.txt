@@ -1,0 +1,6 @@
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\DTO\bin\Debug\DTO.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\DTO\bin\Debug\DTO.pdb
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\DTO\obj\Debug\DTO.csproj.AssemblyReference.cache
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\DTO\obj\Debug\DTO.csproj.CoreCompileInputs.cache
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\DTO\obj\Debug\DTO.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\DTO\obj\Debug\DTO.pdb

@@ -1,0 +1,876 @@
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\FastTreeNative.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\LdaNative.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\CpuMathNative.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Database\QuanTracMoiTruong.mdf
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Database\QuanTracMoiTruong_log.ldf
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\EcoProject.exe.config
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\EcoProject.exe
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\EcoProject.pdb
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\BLL.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\BouncyCastle.Cryptography.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\DTO.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\DynamicObj.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\FSharp.Core.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Guna.UI2.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\itextsharp.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\MailKit.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.Bcl.Numerics.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.Core.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.CpuMath.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.Data.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.DataView.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.FastTree.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.KMeansClustering.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.PCA.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.StandardTrainers.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.Transforms.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\MimeKit.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Newtonsoft.Json.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Plotly.NET.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Buffers.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.CodeDom.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Collections.Immutable.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Data.SqlClient.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Formats.Asn1.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Memory.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Numerics.Tensors.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Numerics.Vectors.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Threading.Channels.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.ValueTuple.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\BLL.pdb
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\DTO.pdb
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\BouncyCastle.Cryptography.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\DynamicObj.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\FSharp.Core.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\itextsharp.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\MailKit.pdb
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\MailKit.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\MailKit.dll.config
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.Bcl.Numerics.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.Core.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.CpuMath.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.Data.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.DataView.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.FastTree.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.KMeansClustering.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.PCA.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.StandardTrainers.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Microsoft.ML.Transforms.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\MimeKit.pdb
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\MimeKit.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\MimeKit.dll.config
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Newtonsoft.Json.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Plotly.NET.pdb
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\Plotly.NET.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Buffers.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Collections.Immutable.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Data.SqlClient.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Formats.Asn1.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Memory.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Numerics.Tensors.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Numerics.Vectors.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Threading.Channels.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\System.ValueTuple.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\cs\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\de\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\es\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\fr\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\it\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\ja\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\ko\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\pl\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\pt-BR\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\ru\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\tr\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\zh-Hans\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\bin\Debug\zh-Hant\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.Add_customer.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.Add_Orders.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.dashboard.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.FogetPassword.doi_mat_khau.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.FogetPassword.FogetPass.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.Form1.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_khi_thai.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_khong_khi.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_nuoc_mat.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.Nhap_lieu.hien_truong_khi_thai.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.hien_truong_khong_khi.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.Nhap_lieu.hien_truong_nuoc_mat.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.phan_tich_khi_thai.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.phan_tich_khong_khi.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.phan_tich_nuoc_mat.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.Properties.Resources.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.Update_content.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.Update_customer.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.user_control.uc_add_customer.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.user_control.uc_customer.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.user_control.uc_historyand_udit_log.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.user_control.uc_home.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.user_control.uc_lab_analysis_management1.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.user_control.uc_notifications.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.user_control.uc_order.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.user_control.uc_reports.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\GUI.csproj.Up2Date
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.exe
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.6.1\obj\Debug\EcoProject.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\FastTreeNative.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\LdaNative.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\CpuMathNative.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Database\QuanTracMoiTruong.mdf
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Database\QuanTracMoiTruong_log.ldf
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\EcoProject.exe.config
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\EcoProject.exe
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\EcoProject.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\BLL.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\BouncyCastle.Cryptography.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\DTO.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\DynamicObj.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\FSharp.Core.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Guna.UI2.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\itextsharp.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\MailKit.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.Bcl.Numerics.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.Core.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.CpuMath.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.Data.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.DataView.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.FastTree.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.KMeansClustering.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.PCA.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.StandardTrainers.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.Transforms.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\MimeKit.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Newtonsoft.Json.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Plotly.NET.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Buffers.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.CodeDom.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Collections.Immutable.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Data.SqlClient.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Formats.Asn1.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Memory.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Numerics.Tensors.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Numerics.Vectors.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Threading.Channels.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.ValueTuple.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\DAL.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\BLL.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\DTO.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\BouncyCastle.Cryptography.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\DynamicObj.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\FSharp.Core.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\itextsharp.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\MailKit.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\MailKit.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\MailKit.dll.config
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.Bcl.Numerics.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.Core.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.CpuMath.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.Data.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.DataView.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.FastTree.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.KMeansClustering.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.PCA.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.StandardTrainers.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Microsoft.ML.Transforms.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\MimeKit.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\MimeKit.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\MimeKit.dll.config
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Newtonsoft.Json.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Plotly.NET.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\Plotly.NET.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Buffers.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Collections.Immutable.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Data.SqlClient.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Formats.Asn1.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Memory.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Numerics.Tensors.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Numerics.Vectors.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Threading.Channels.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\System.ValueTuple.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\DAL.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\cs\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\de\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\es\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\fr\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\it\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\ja\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\ko\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\pl\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\pt-BR\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\ru\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\tr\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\zh-Hans\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\bin\Debug\zh-Hant\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.Add_customer.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.Add_Orders.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.dashboard.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.FogetPassword.doi_mat_khau.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.FogetPassword.FogetPass.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.Form1.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_khi_thai.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_khong_khi.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_nuoc_mat.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.Nhap_lieu.hien_truong_khi_thai.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.hien_truong_khong_khi.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.Nhap_lieu.hien_truong_nuoc_mat.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.phan_tich_khi_thai.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.phan_tich_khong_khi.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.phan_tich_nuoc_mat.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.Properties.Resources.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.Update_content.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.Update_customer.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.user_control.uc_add_customer.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.user_control.uc_customer.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.user_control.uc_historyand_udit_log.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.user_control.uc_home.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.user_control.uc_lab_analysis_management1.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.user_control.uc_notifications.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.user_control.uc_order.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.user_control.uc_reports.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\GUI.csproj.Up2Date
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.exe
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer\obj\Debug\EcoProject.pdb
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\FastTreeNative.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\LdaNative.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\CpuMathNative.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Database\QuanTracMoiTruong.mdf
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Database\QuanTracMoiTruong_log.ldf
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\EcoProject.exe.config
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\EcoProject.exe
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\EcoProject.pdb
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\BLL.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\BouncyCastle.Cryptography.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DTO.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DynamicObj.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\FSharp.Core.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Guna.UI2.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\itextsharp.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MailKit.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.Bcl.Numerics.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Core.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.CpuMath.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Data.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.DataView.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.FastTree.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.KMeansClustering.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.PCA.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.StandardTrainers.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Transforms.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MimeKit.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Newtonsoft.Json.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Plotly.NET.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Buffers.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.CodeDom.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Collections.Immutable.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Data.SqlClient.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Formats.Asn1.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Memory.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Numerics.Tensors.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Numerics.Vectors.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Threading.Channels.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.ValueTuple.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DAL.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\BLL.pdb
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DTO.pdb
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\BouncyCastle.Cryptography.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DynamicObj.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\FSharp.Core.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\itextsharp.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MailKit.pdb
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MailKit.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MailKit.dll.config
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.Bcl.Numerics.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Core.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.CpuMath.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Data.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.DataView.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.FastTree.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.KMeansClustering.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.PCA.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.StandardTrainers.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Transforms.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MimeKit.pdb
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MimeKit.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MimeKit.dll.config
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Newtonsoft.Json.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Plotly.NET.pdb
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Plotly.NET.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Buffers.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Collections.Immutable.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Data.SqlClient.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Formats.Asn1.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Memory.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Numerics.Tensors.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Numerics.Vectors.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Threading.Channels.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.ValueTuple.xml
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DAL.pdb
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\cs\FSharp.Core.resources.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\de\FSharp.Core.resources.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\es\FSharp.Core.resources.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\fr\FSharp.Core.resources.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\it\FSharp.Core.resources.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\ja\FSharp.Core.resources.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\ko\FSharp.Core.resources.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\pl\FSharp.Core.resources.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\pt-BR\FSharp.Core.resources.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\ru\FSharp.Core.resources.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\tr\FSharp.Core.resources.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\zh-Hans\FSharp.Core.resources.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\zh-Hant\FSharp.Core.resources.dll
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Add_customer.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Add_Orders.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.dashboard.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.FogetPassword.doi_mat_khau.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.FogetPassword.FogetPass.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Form1.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_khi_thai.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_khong_khi.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_nuoc_mat.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.hien_truong_khi_thai.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.hien_truong_khong_khi.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.hien_truong_nuoc_mat.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.phan_tich_khi_thai.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.phan_tich_khong_khi.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.phan_tich_nuoc_mat.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Properties.Resources.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Update_content.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Update_customer.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_add_customer.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_customer.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_historyand_udit_log.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_home.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_lab_analysis_management1.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_notifications.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_order.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_reports.resources
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\GUI.csproj.Up2Date
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.exe
+D:\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.pdb
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\FastTreeNative.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\LdaNative.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\CpuMathNative.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Database\QuanTracMoiTruong.mdf
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Database\QuanTracMoiTruong_log.ldf
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\EcoProject.exe.config
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\EcoProject.exe
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\EcoProject.pdb
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\BLL.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\BouncyCastle.Cryptography.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DTO.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DynamicObj.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\FSharp.Core.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Guna.UI2.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\itextsharp.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MailKit.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.Bcl.Numerics.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Core.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.CpuMath.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Data.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.DataView.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.FastTree.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.KMeansClustering.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.PCA.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.StandardTrainers.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Transforms.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MimeKit.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Newtonsoft.Json.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Plotly.NET.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Buffers.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.CodeDom.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Collections.Immutable.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Data.SqlClient.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Formats.Asn1.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Memory.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Numerics.Tensors.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Numerics.Vectors.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Threading.Channels.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.ValueTuple.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DAL.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\BLL.pdb
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DTO.pdb
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\BouncyCastle.Cryptography.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DynamicObj.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\FSharp.Core.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\itextsharp.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MailKit.pdb
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MailKit.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MailKit.dll.config
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.Bcl.Numerics.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Core.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.CpuMath.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Data.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.DataView.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.FastTree.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.KMeansClustering.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.PCA.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.StandardTrainers.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Transforms.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MimeKit.pdb
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MimeKit.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MimeKit.dll.config
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Newtonsoft.Json.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Plotly.NET.pdb
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Plotly.NET.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Buffers.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Collections.Immutable.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Data.SqlClient.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Formats.Asn1.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Memory.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Numerics.Tensors.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Numerics.Vectors.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Threading.Channels.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.ValueTuple.xml
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DAL.pdb
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\cs\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\de\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\es\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\fr\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\it\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\ja\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\ko\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\pl\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\pt-BR\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\ru\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\tr\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\zh-Hans\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\zh-Hant\FSharp.Core.resources.dll
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Add_customer.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Add_Orders.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.dashboard.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.FogetPassword.doi_mat_khau.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.FogetPassword.FogetPass.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Form1.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_khi_thai.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_khong_khi.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_nuoc_mat.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.hien_truong_khi_thai.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.hien_truong_khong_khi.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.hien_truong_nuoc_mat.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.phan_tich_khi_thai.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.phan_tich_khong_khi.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.phan_tich_nuoc_mat.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Properties.Resources.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Update_content.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Update_customer.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_customer.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_historyand_udit_log.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_home.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_lab_analysis_management1.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_notifications.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_order.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_reports.resources
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\GUI.csproj.Up2Date
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.exe
+D:\Code trong TDT\3rd year\CNPM\TienDo4\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\FastTreeNative.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\LdaNative.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\CpuMathNative.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Database\QuanTracMoiTruong.mdf
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Database\QuanTracMoiTruong_log.ldf
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\EcoProject.exe.config
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\EcoProject.exe
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\EcoProject.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\BLL.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\BouncyCastle.Cryptography.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DTO.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DynamicObj.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\FSharp.Core.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Guna.UI2.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\itextsharp.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MailKit.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.Bcl.Numerics.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Core.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.CpuMath.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Data.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.DataView.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.FastTree.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.KMeansClustering.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.PCA.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.StandardTrainers.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Transforms.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MimeKit.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Newtonsoft.Json.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Plotly.NET.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Buffers.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.CodeDom.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Collections.Immutable.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Data.SqlClient.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Formats.Asn1.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Memory.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Numerics.Tensors.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Numerics.Vectors.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Threading.Channels.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.ValueTuple.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DAL.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\BLL.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DTO.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\BouncyCastle.Cryptography.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DynamicObj.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\FSharp.Core.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\itextsharp.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MailKit.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MailKit.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MailKit.dll.config
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.Bcl.Numerics.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Core.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.CpuMath.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Data.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.DataView.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.FastTree.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.KMeansClustering.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.PCA.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.StandardTrainers.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Microsoft.ML.Transforms.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MimeKit.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MimeKit.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\MimeKit.dll.config
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Newtonsoft.Json.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Plotly.NET.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\Plotly.NET.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Buffers.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Collections.Immutable.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Data.SqlClient.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Formats.Asn1.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Memory.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Numerics.Tensors.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Numerics.Vectors.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Threading.Channels.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\System.ValueTuple.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\DAL.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\cs\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\de\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\es\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\fr\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\it\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\ja\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\ko\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\pl\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\pt-BR\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\ru\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\tr\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\zh-Hans\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\bin\Debug\zh-Hant\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Add_customer.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Add_Orders.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.dashboard.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.FogetPassword.doi_mat_khau.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.FogetPassword.FogetPass.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Form1.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_khi_thai.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_khong_khi.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_nuoc_mat.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.hien_truong_khi_thai.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.hien_truong_khong_khi.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.hien_truong_nuoc_mat.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.phan_tich_khi_thai.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.phan_tich_khong_khi.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.phan_tich_nuoc_mat.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Properties.Resources.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Update_content.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.Update_customer.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_customer.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_historyand_udit_log.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_home.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_lab_analysis_management1.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_notifications.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_order.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_reports.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\GUI.csproj.Up2Date
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.exe
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7_3Layer_Mẫu\obj\Debug\EcoProject.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.Add_customer.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.Add_Orders.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.dashboard.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.FogetPassword.doi_mat_khau.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.FogetPassword.FogetPass.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.Form1.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_khi_thai.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_khong_khi.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_nuoc_mat.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.hien_truong_khi_thai.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.hien_truong_khong_khi.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.hien_truong_nuoc_mat.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.phan_tich_khi_thai.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.phan_tich_khong_khi.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.phan_tich_nuoc_mat.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.Properties.Resources.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.Update_content.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.Update_customer.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_customer.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_historyand_udit_log.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_home.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_lab_analysis_management1.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_notifications.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_order.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_reports.resources
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.exe
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\EcoProject.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\FastTreeNative.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\LdaNative.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\CpuMathNative.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Database\QuanTracMoiTruong.mdf
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Database\QuanTracMoiTruong_log.ldf
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\EcoProject.exe.config
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\EcoProject.exe
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\EcoProject.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\BLL.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\BouncyCastle.Cryptography.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\DTO.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\DynamicObj.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\FSharp.Core.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Guna.UI2.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\itextsharp.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\MailKit.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.Bcl.Numerics.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.Core.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.CpuMath.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.Data.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.DataView.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.FastTree.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.KMeansClustering.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.PCA.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.StandardTrainers.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.Transforms.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\MimeKit.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Newtonsoft.Json.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Plotly.NET.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Buffers.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.CodeDom.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Collections.Immutable.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Data.SqlClient.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Formats.Asn1.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Memory.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Numerics.Tensors.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Numerics.Vectors.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Threading.Channels.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.ValueTuple.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\DAL.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\BLL.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\DTO.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\BouncyCastle.Cryptography.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\DynamicObj.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\FSharp.Core.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\itextsharp.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\MailKit.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\MailKit.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\MailKit.dll.config
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.Bcl.Numerics.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.Core.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.CpuMath.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.Data.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.DataView.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.FastTree.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.KMeansClustering.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.PCA.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.StandardTrainers.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Microsoft.ML.Transforms.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\MimeKit.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\MimeKit.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\MimeKit.dll.config
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Newtonsoft.Json.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Plotly.NET.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\Plotly.NET.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Buffers.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Collections.Immutable.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Data.SqlClient.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Formats.Asn1.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Memory.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Numerics.Tensors.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Numerics.Vectors.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Threading.Channels.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\System.ValueTuple.xml
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\DAL.pdb
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\cs\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\de\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\es\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\fr\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\it\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\ja\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\ko\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\pl\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\pt-BR\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\ru\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\tr\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\zh-Hans\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\bin\Debug\zh-Hant\FSharp.Core.resources.dll
+D:\BT\Year 3\HK1\CNPM\EcoProject_Version1.7.1_3Layer_Mẫu\obj\Debug\GUI.csproj.Up2Date
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\FastTreeNative.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\LdaNative.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\CpuMathNative.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Database\QuanTracMoiTruong.mdf
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Database\QuanTracMoiTruong_log.ldf
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\EcoProject.exe.config
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\EcoProject.exe
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\EcoProject.pdb
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\BLL.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\BouncyCastle.Cryptography.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\DTO.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\DynamicObj.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\FSharp.Core.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Guna.UI2.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\itextsharp.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\MailKit.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.Bcl.Numerics.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.Core.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.CpuMath.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.Data.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.DataView.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.FastTree.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.KMeansClustering.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.PCA.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.StandardTrainers.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.Transforms.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\MimeKit.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Newtonsoft.Json.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Plotly.NET.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Buffers.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.CodeDom.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Collections.Immutable.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Data.SqlClient.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Formats.Asn1.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Memory.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Numerics.Tensors.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Numerics.Vectors.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Threading.Channels.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.ValueTuple.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\DAL.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\BLL.pdb
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\DTO.pdb
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\BouncyCastle.Cryptography.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\DynamicObj.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\FSharp.Core.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\itextsharp.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\MailKit.pdb
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\MailKit.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\MailKit.dll.config
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.Bcl.Numerics.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.Core.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.CpuMath.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.Data.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.DataView.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.FastTree.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.KMeansClustering.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.PCA.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.StandardTrainers.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Microsoft.ML.Transforms.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\MimeKit.pdb
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\MimeKit.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\MimeKit.dll.config
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Newtonsoft.Json.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Plotly.NET.pdb
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\Plotly.NET.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Buffers.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Collections.Immutable.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Data.SqlClient.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Formats.Asn1.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Memory.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Numerics.Tensors.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Numerics.Vectors.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Threading.Channels.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\System.ValueTuple.xml
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\DAL.pdb
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\cs\FSharp.Core.resources.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\de\FSharp.Core.resources.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\es\FSharp.Core.resources.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\fr\FSharp.Core.resources.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\it\FSharp.Core.resources.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\ja\FSharp.Core.resources.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\ko\FSharp.Core.resources.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\pl\FSharp.Core.resources.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\pt-BR\FSharp.Core.resources.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\ru\FSharp.Core.resources.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\tr\FSharp.Core.resources.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\zh-Hans\FSharp.Core.resources.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\bin\Debug\zh-Hant\FSharp.Core.resources.dll
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.Add_customer.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.Add_Orders.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.dashboard.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.FogetPassword.doi_mat_khau.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.FogetPassword.FogetPass.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.Form1.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_khi_thai.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_khong_khi.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.chi_tieu_nuoc_mat.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.hien_truong_khi_thai.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.hien_truong_khong_khi.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.Nhap_lieu.hien_truong_nuoc_mat.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.phan_tich_khi_thai.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.phan_tich_khong_khi.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.phan_tich_nuoc_mat.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.Properties.Resources.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.Update_content.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.Update_customer.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_customer.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_historyand_udit_log.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_home.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_lab_analysis_management1.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_notifications.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_order.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.user_control.uc_reports.resources
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\GUI.csproj.Up2Date
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.exe
+D:\DaiHoc\Nam3\HKI\CNPM\EcoProject_Version1.8.0_3Layer_Mẫu\obj\Debug\EcoProject.pdb
